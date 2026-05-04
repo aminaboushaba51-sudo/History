@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HistoryHub – Archives &amp; Bibliographie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>HistoryHub</h1>
+  <p><em>Archives &amp; Bibliographie</em></p>
+</header>
+<nav>
+  <a href="index.html">Hall d'Entrée</a>
+  <a href="#archives">Analyse d'Archives</a>
+  <a href="#don">Formulaire de Don</a>
+  <a href="#biblio">Bibliographie</a>
+</nav>
+<main>
+
+  <section id="archives">
+    <h2>Analyse d'Archives</h2>
+    <article class="card">
+      <h3>Collection Photographique</h3>
+      <p>Nos archives contiennent des <strong>documents rares</strong> et <mark>photographies historiques</mark>
+      couvrant <em>plus d'un siècle</em> d'histoire mondiale. Chaque pièce est <b>numérisée</b> et <i>référencée</i>.</p>
+      <figure>
+        <img src="https://picsum.photos/seed/archive1/700/280" alt="Document d'archive historique – Traité de Versailles 1919">
+        <figcaption><strong>Traité de Versailles</strong>, 1919 — <small>Collection nationale, domaine public</small></figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/archive2/700/280" alt="Photographie d'époque – Reconstitution années 1940">
+        <figcaption>Reconstitution historique, années 1940 — <em>© Fonds photographique HistoryHub</em></figcaption>
+      </figure>
+    </article>
+    <aside>
+      <h4>Le Saviez-vous ?</h4>
+      <p><b>Plus de 50 000 documents</b> sont numérisés dans nos archives.<br>
+      <i>Accès chercheurs sur demande</i> : <a href="mailto:archives@historyhub.fr">archives@historyhub.fr</a></p>
+    </aside>
+    <hr>
+    <article class="card">
+      <h3>Périodes et Collections</h3>
+      <ul class="simple">
+        <li>Belle Époque (1871–1914)</li>
+        <li>Entre-deux-guerres (1918–1939)</li>
+        <li>Décolonisation (1945–1975)</li>
+        <li>Guerre Froide (1947–1991)</li>
+        <li>Mondialisation (1991–présent)</li>
+      </ul>
+      <h4>Disponibilité des Formats par Collection</h4>
+      <table>
+        <thead>
+          <tr><th rowspan="2">Collection</th><th colspan="3">Formats disponibles</th></tr>
+          <tr><th>Photo</th><th>Vidéo</th><th>Texte</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Guerres Mondiales</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Révolutions &amp; Soulèvements</td><td>✓</td><td>✗</td><td>✓</td></tr>
+          <tr><td>Traités &amp; Accords de paix</td><td>✗</td><td>✗</td><td>✓</td></tr>
+          <tr><td>Conquête spatiale</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4">Catalogue complet disponible sur demande écrite</td></tr>
+        </tfoot>
+      </table>
+      <h5>Archives Nationales – Localisation</h5>
+      <h6>Intégration carte externe via iframe</h6>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2623.58!2d2.35443!3d48.88027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e7e3b0b7c75%3A0x4bf1a5af4b1e2c0b!2sArchives%20nationales!5e0!3m2!1sfr!2sfr"
+        height="220" loading="lazy" title="Archives Nationales – Paris"></iframe>
+    </article>
+    <article class="card">
+      <h3>Conférence Audio – Histoire Contemporaine</h3>
+      <p>Enregistrement de la conférence <em>« Mémoire et Archives »</em> :</p>
+      <audio controls>
+        <source src="conference.mp3" type="audio/mpeg">
+        Votre navigateur ne supporte pas la lecture audio.
+      </audio>
+      <h4>Documentaire sur les Archives</h4>
+      <video controls width="100%" height="180" poster="https://picsum.photos/seed/archivevid/800/180">
+        <source src="archives-doc.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture vidéo.
+      </video>
+    </article>
+  </section>
+
+  <hr>
+
+  <section id="don">
+    <h2>Formulaire de Don</h2>
+    <div class="card">
+      <h3>Soutenez notre Mission</h3>
+      <p>Votre <strong>générosité</strong> permet de <em>préserver l'histoire</em> pour les générations futures.
+      <mark>Chaque don compte.</mark></p>
+      <p>Renseignements : <a href="tel:+33198765432">+33 1 98 76 54 32</a> &nbsp;|&nbsp;
+      <a href="https://www.archives-nationales.culture.gouv.fr" target="_blank" rel="noopener noreferrer">Archives Nationales</a></p>
+      <form>
+        <label for="donneur">Nom du donateur *</label>
+        <input type="text" id="donneur" name="donneur" placeholder="Prénom Nom" required pattern="[A-Za-zÀ-ÿ ]{2,50}">
+        <label for="email-don">Adresse email *</label>
+        <input type="email" id="email-don" name="email" placeholder="votre@email.fr" required>
+        <label for="pass-don">Créer un mot de passe *</label>
+        <input type="password" id="pass-don" name="password" placeholder="Minimum 8 caractères" minlength="8" required>
+        <label for="montant">Montant du don en € *</label>
+        <input type="number" id="montant" name="montant" min="1" max="100000" placeholder="Ex : 50" required>
+        <label for="date-don">Date souhaitée du virement</label>
+        <input type="date" id="date-don" name="date">
+        <label for="type-don">Type de contribution</label>
+        <select id="type-don" name="type">
+          <option value="">-- Sélectionner --</option>
+          <option value="unique">Don unique</option>
+          <option value="mensuel">Don mensuel</option>
+          <option value="document">Don de document historique</option>
+        </select>
+        <label for="commentaire">Message d'accompagnement</label>
+        <textarea id="commentaire" name="commentaire" rows="3" placeholder="Précisez votre don..."></textarea>
+        <div class="btn-row">
+          <button type="submit">Confirmer le Don</button>
+          <button type="reset">Annuler</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="biblio">
+    <h2>Bibliographie</h2>
+    <article class="card">
+      <h3>Ouvrages de Référence</h3>
+      <p>Sources <strong>académiques</strong> et <em>archives numériques</em> citées :</p>
+      <ul class="biblio">
+        <li><b>Hobsbawm, E.</b> — <i>L'Âge des extrêmes</i>, Complexe, 1994</li>
+        <li><b>Ferro, M.</b> — <i>Histoire de la Première Guerre Mondiale</i>, Payot, 1969</li>
+        <li><b>Braudel, F.</b> — <i>La Méditerranée</i>, Armand Colin, 1949</li>
+        <li><b>Keegan, J.</b> — <i>La Première Guerre Mondiale</i>, Perrin, 1998</li>
+        <li><b>UNESCO</b> — <a href="https://www.unesco.org" target="_blank" rel="noopener noreferrer">Archives en ligne</a></li>
+      </ul>
+      <h4>Ressources Numériques</h4>
+      <ol class="num">
+        <li>Gallica – Bibliothèque nationale de France</li>
+        <li>Europeana – Patrimoine culturel européen</li>
+        <li>Internet Archive – Archive.org</li>
+      </ol>
+      <hr>
+      <h5>Contact Bibliothèque</h5>
+      <p><a href="mailto:biblio@historyhub.fr">biblio@historyhub.fr</a> | <a href="tel:+33123456790">+33 1 23 45 67 90</a></p>
+      <small>Horaires : Lun–Ven, 9h–17h (hors jours fériés)</small>
+    </article>
+  </section>
+
+</main>
+<footer>
+  <p><strong>HistoryHub</strong> &copy; 2024 — Musée virtuel sans but lucratif</p>
+  <p><a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a> | <a href="index.html">Retour au Hall d'Entrée</a></p>
+  <p><small>Tous droits réservés — Contenu sous licence Creative Commons</small></p>
+</footer>
+</body>
+</html>
