@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HistoryHub — Chronologie du XXe siècle et analyse des archives historiques photographiques.">
+    <meta name="author" content="HistoryHub Museum">
+    <meta name="keywords" content="chronologie, XXe siècle, archives historiques, photographies, guerres mondiales">
+    <title>HistoryHub — Chronologie &amp; Archives</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header>
+        <div class="container">
+            <a href="index.html" id="site-logo">
+                <span class="logo-icon">🏛️</span>
+                <div>
+                    <h1>HistoryHub</h1>
+                    <span class="logo-tagline">Musée Virtuel d'Histoire Contemporaine</span>
+                </div>
+            </a>
+
+            <nav id="main-nav" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Hall d'Entrée</a></li>
+                    <li><a href="chronologie.html" class="active">Chronologie &amp; Archives</a></li>
+                    <li><a href="formulaire.html">Soutenir le Musée</a></li>
+                    <li><a href="index.html#guide-audio">Guide Audio</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================== HERO PAGE ===================== -->
+    <section id="hero">
+        <div class="container">
+            <h6>Collections numérisées</h6>
+            <h2>Chronologie &amp; <mark>Archives du XXe Siècle</mark></h2>
+            <p class="hero-subtitle">
+                <em>De 1914 à 2001 — les événements qui ont transformé notre monde.</em>
+            </p>
+            <div class="flex-gap" style="justify-content:center;">
+                <a href="#chronologie" class="btn">Voir la Frise</a>
+                <a href="#archives" class="btn btn-outline">Archives Photos</a>
+                <a href="#carte" class="btn btn-outline">Carte Interactive</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <div class="container">
+            <div class="content-with-aside">
+
+                <!-- ---- COLONNE PRINCIPALE ---- -->
+                <div>
+
+                    <!-- CHRONOLOGIE -->
+                    <section id="chronologie">
+                        <div class="section-header">
+                            <h2>📅 Frise Chronologique</h2>
+                        </div>
+
+                        <p>
+                            Le <strong>XXe siècle</strong> fut le siècle de tous les extrêmes :
+                            deux guerres mondiales, la révolution technologique, la décolonisation
+                            et l'essor des droits de l'Homme. Voici les événements
+                            <mark>les plus marquants</mark> de cette période.
+                        </p>
+
+                        <br>
+
+                        <!-- Frise — Liste ordonnée (ol) -->
+                        <ol class="timeline">
+                            <li>
+                                <span class="t-year">1914</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4 id="ww1">Début de la Première Guerre Mondiale</h4>
+                                    <p>
+                                        L'assassinat de l'Archiduc François-Ferdinand à Sarajevo déclenche
+                                        un conflit qui embrase l'Europe entière.
+                                        <span class="badge badge-brown">WWI</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1917</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Révolution Russe</h4>
+                                    <p>
+                                        Les bolchéviques de <em>Lénine</em> renversent le régime tsariste.
+                                        Naissance de l'URSS et début de l'ère soviétique.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1918</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Armistice — Fin de la Grande Guerre</h4>
+                                    <p>
+                                        Le <b>11 novembre 1918 à 11h</b>, les armes se taisent.
+                                        Bilan : <strong>~18 millions de morts</strong>.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1929</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Le Grand Krach Boursier</h4>
+                                    <p>
+                                        L'effondrement de Wall Street plonge le monde dans la
+                                        <i>Grande Dépression</i>, creuset des totalitarismes des années 1930.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1933</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Hitler au Pouvoir en Allemagne</h4>
+                                    <p>
+                                        Adolf Hitler devient Chancelier d'Allemagne le <b>30 janvier 1933</b>.
+                                        Le <mark>IIIe Reich</mark> s'installe progressivement.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1939</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4 id="ww2">Début de la Seconde Guerre Mondiale</h4>
+                                    <p>
+                                        L'invasion de la Pologne le <b>1er septembre 1939</b> marque le début
+                                        du conflit le plus meurtrier de l'histoire humaine.
+                                        <span class="badge badge-gold">WWII</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1944</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Débarquement en Normandie — D-Day</h4>
+                                    <p>
+                                        Le <b>6 juin 1944</b>, les Alliés ouvrent un deuxième front en Europe.
+                                        Opération Overlord : <em>170 000 soldats</em> en 24 heures.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1945</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Capitulation du Reich — Bombe Atomique</h4>
+                                    <p>
+                                        8 mai : capitulation allemande. Août : bombes atomiques
+                                        sur <strong>Hiroshima</strong> et <strong>Nagasaki</strong>.
+                                        Fin de la WWII. Bilan : <mark>~80 millions de victimes</mark>.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1947</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4 id="cold-war">Début de la Guerre Froide</h4>
+                                    <p>
+                                        La doctrine Truman et le Plan Marshall divisent le monde
+                                        en deux blocs : <em>Est vs Ouest</em>, capitalisme vs communisme.
+                                        <span class="badge badge-outline">Guerre Froide</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1948</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Déclaration Universelle des Droits de l'Homme</h4>
+                                    <p>
+                                        Adoptée par l'ONU le <b>10 décembre 1948</b> à Paris,
+                                        ce texte fondateur protège les droits inaliénables de tout être humain.
+                                    </p>
+                                </div>
+                            </li>
+                        </ol>
+
+                        <!-- Suite de la chronologie (deuxième partie) -->
+                        <br>
+                        <h3>1950–2001 : L'Époque Contemporaine</h3>
+                        <br>
+
+                        <ol class="timeline" start="11">
+                            <li>
+                                <span class="t-year">1957</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Spoutnik &amp; Traité de Rome</h4>
+                                    <p>
+                                        L'URSS lance le premier satellite artificiel.
+                                        L'Europe crée la <em>Communauté Économique Européenne</em>.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1961</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Mur de Berlin — Gagarine dans l'Espace</h4>
+                                    <p>
+                                        La RDA érige le <b>Mur de Berlin</b>.
+                                        <i>Youri Gagarine</i> devient le premier homme dans l'espace.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1969</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Apollo 11 — Premiers Pas sur la Lune</h4>
+                                    <p>
+                                        <b>Neil Armstrong</b> foule le sol lunaire le <b>20 juillet 1969</b> :
+                                        <mark>« Un petit pas pour l'homme, un bond de géant pour l'Humanité. »</mark>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1989</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Chute du Mur de Berlin</h4>
+                                    <p>
+                                        Le <b>9 novembre 1989</b>, des milliers de Berlinois abattent le mur.
+                                        La réunification allemande s'ouvre. La Guerre Froide touche à sa fin.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="t-year">1991</span>
+                                <span class="t-dot"></span>
+                                <div class="t-content">
+                                    <h4>Dissolution de l'URSS</h4>
+                                    <p>
+                                        Le <b>25 décembre 1991</b>, Mikhaïl Gorbatchev démissionne.
+                                        Quinze républiques indépendantes voient le jour.
+                                        <span class="badge badge-outline">Fin Guerre Froide</span>
+                                    </p>
+                                </div>
+                            </li>
+                        </ol>
+                    </section>
+
+                    <hr>
+
+                    <!-- TABLEAU DES CONFLITS -->
+                    <section id="tableau-conflits">
+                        <div class="section-header">
+                            <h2>📊 Tableau des Grands Conflits</h2>
+                        </div>
+
+                        <p>
+                            Comparaison des principaux conflits armés du XXe siècle,
+                            classés par <strong>ampleur</strong> et <strong>durée</strong>.
+                        </p>
+
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Conflit</th>
+                                        <th>Période</th>
+                                        <th>Pays impliqués</th>
+                                        <th colspan="2">Pertes humaines</th>
+                                        <th>Issue</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>1ère Guerre Mondiale</strong></td>
+                                        <td>1914–1918</td>
+                                        <td>+30 nations</td>
+                                        <td>~10 M militaires</td>
+                                        <td>~8 M civils</td>
+                                        <td>Traité de Versailles</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>2e Guerre Mondiale</strong></td>
+                                        <td>1939–1945</td>
+                                        <td>+50 nations</td>
+                                        <td>~25 M militaires</td>
+                                        <td>~55 M civils</td>
+                                        <td>Capitulation Axes</td>
+                                    </tr>
+                                    <tr>
+                                        <td rowspan="2"><strong>Conflits de la<br>Guerre Froide</strong></td>
+                                        <td>1950–1953</td>
+                                        <td>Corée / ONU / Chine</td>
+                                        <td colspan="2">~4,5 M victimes</td>
+                                        <td>Armistice (non signé)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>1955–1975</td>
+                                        <td>Vietnam / USA</td>
+                                        <td colspan="2">~3,5 M victimes</td>
+                                        <td>Réunification Vietnam</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Guerre du Golfe</strong></td>
+                                        <td>1990–1991</td>
+                                        <td>34 nations (ONU)</td>
+                                        <td>~300 000 victimes</td>
+                                        <td>—</td>
+                                        <td>Libération Koweït</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="6">
+                                            <em>
+                                                Sources : Encyclopædia Britannica, SIPRI, Archives ONU.
+                                                Les chiffres sont des estimations historiques.
+                                            </em>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </section>
+
+                    <hr>
+
+                    <!-- ARCHIVES PHOTOS -->
+                    <section id="archives">
+                        <div class="section-header">
+                            <h2>🖼️ Analyse d'Archives</h2>
+                        </div>
+
+                        <p>
+                            Notre fonds photographique documente les moments clés du siècle.
+                            Chaque image est accompagnée d'une <em>légende contextualisée</em>
+                            par nos historiens.
+                        </p>
+
+                        <br>
+
+                        <div class="archives-grid">
+
+                            <figure>
+                                <img
+                                    src="images/tranchees-ww1.jpg"
+                                    alt="Soldats français dans les tranchées de la Somme, 1916"
+                                    width="600"
+                                    height="400"
+                                    loading="lazy"
+                                >
+                                <figcaption>
+                                    <strong>Tranchées de la Somme, 1916.</strong>
+                                    <br>
+                                    La guerre de position caractérise la WWI : des millions de soldats vivent et meurent
+                                    dans ces boyaux de boue sur des centaines de kilomètres.
+                                    <br>
+                                    <small>© Archives Nationales — Domaine public</small>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img
+                                    src="images/debarquement-normandie.jpg"
+                                    alt="Soldats américains débarquant sur les plages de Normandie, juin 1944"
+                                    width="600"
+                                    height="400"
+                                    loading="lazy"
+                                >
+                                <figcaption>
+                                    <strong>Débarquement en Normandie, 6 juin 1944.</strong>
+                                    <br>
+                                    L'Opération Overlord mobilise <em>156 000 soldats alliés</em>
+                                    sur les plages normandes. Un tournant décisif de la Seconde Guerre Mondiale.
+                                    <br>
+                                    <small>© U.S. National Archives — Domaine public</small>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img
+                                    src="images/mur-berlin.jpg"
+                                    alt="Chute du Mur de Berlin, novembre 1989"
+                                    width="600"
+                                    height="400"
+                                    loading="lazy"
+                                >
+                                <figcaption>
+                                    <strong>Chute du Mur de Berlin, 9 novembre 1989.</strong>
+                                    <br>
+                                    Des milliers de Berlinois démantèlent le symbole de la division de l'Europe.
+                                    Une nuit qui marque la fin de la <mark>Guerre Froide</mark>.
+                                    <br>
+                                    <small>© Bundesarchiv — Licence Creative Commons</small>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img
+                                    src="images/apollo-11.jpg"
+                                    alt="Astronaute Neil Armstrong sur la Lune lors d'Apollo 11, juillet 1969"
+                                    width="600"
+                                    height="400"
+                                    loading="lazy"
+                                >
+                                <figcaption>
+                                    <strong>Mission Apollo 11, 20 juillet 1969.</strong>
+                                    <br>
+                                    <i>Neil Armstrong</i> et <i>Buzz Aldrin</i> posent le pied sur la Lune.
+                                    L'humanité réalise l'un de ses défis les plus ambitieux.
+                                    <br>
+                                    <small>© NASA — Domaine public</small>
+                                </figcaption>
+                            </figure>
+
+                        </div>
+                    </section>
+
+                    <hr>
+
+                    <!-- DOCUMENTAIRE VIDÉO -->
+                    <section id="documentaire">
+                        <div class="section-header">
+                            <h2>🎬 Documentaire — La Mémoire du Siècle</h2>
+                        </div>
+
+                        <article>
+                            <h3>« Les Grandes Guerres : Comprendre pour ne pas oublier »</h3>
+                            <h5>Production HistoryHub — Durée : 28 minutes</h5>
+
+                            <p>
+                                Ce documentaire retrace, à travers des archives inédites,
+                                les causes profondes et les conséquences durables des deux guerres mondiales.
+                                Une production exclusive, réalisée en collaboration avec
+                                <b>l'Institut National de l'Audiovisuel</b>.
+                            </p>
+
+                            <div class="video-wrapper">
+                                <video controls poster="images/poster-documentaire.jpg">
+                                    <source src="medias/documentaire-grandes-guerres.mp4" type="video/mp4">
+                                    <source src="medias/documentaire-grandes-guerres.webm" type="video/webm">
+                                    <p>
+                                        Votre navigateur ne supporte pas la lecture vidéo.
+                                        <a href="medias/documentaire-grandes-guerres.mp4">Télécharger le documentaire</a>.
+                                    </p>
+                                </video>
+                            </div>
+
+                            <p>
+                                <small>
+                                    Format : MP4 / H.264 — Résolution : 1920×1080 —
+                                    Sous-titres disponibles en : FR, EN, ES, DE
+                                </small>
+                            </p>
+                        </article>
+                    </section>
+
+                    <hr>
+
+                    <!-- CARTE INTERACTIVE (IFRAME) -->
+                    <section id="carte">
+                        <div class="section-header">
+                            <h2>🗺️ Carte : Les Plages du Débarquement</h2>
+                        </div>
+
+                        <p>
+                            Localisez les plages normandes du <strong>D-Day</strong>,
+                            théâtre de l'Opération Overlord du <em>6 juin 1944</em>.
+                            Les cinq plages — <b>Utah, Omaha, Gold, Juno, Sword</b> —
+                            s'étendent sur <mark>80 kilomètres</mark> de côtes normandes.
+                        </p>
+
+                        <div class="iframe-container">
+                            <iframe
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=-1.8066,49.2800,-0.1099,49.4500&amp;layer=mapnik"
+                                title="Carte OpenStreetMap — Plages du Débarquement en Normandie"
+                                loading="lazy"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <p class="mt-1">
+                            <small>
+                                Carte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributeurs.
+                            </small>
+                        </p>
+
+                        <br>
+
+                        <h4>Les Cinq Plages en Détail</h4>
+                        <ul>
+                            <li><strong>Utah Beach</strong> — Secteur américain, Ste-Marie-du-Mont</li>
+                            <li><strong>Omaha Beach</strong> — Secteur américain, Saint-Laurent-sur-Mer (la plus meurtrière)</li>
+                            <li><strong>Gold Beach</strong> — Secteur britannique, Ver-sur-Mer</li>
+                            <li><strong>Juno Beach</strong> — Secteur canadien, Courseulles-sur-Mer</li>
+                            <li><strong>Sword Beach</strong> — Secteur britannique, Ouistreham</li>
+                        </ul>
+                    </section>
+
+                </div><!-- fin colonne principale -->
+
+                <!-- ---- ASIDE ---- -->
+                <aside aria-label="Navigation rapide et légende">
+                    <h3>🧭 Navigation</h3>
+
+                    <h4>Sur cette page</h4>
+                    <ul class="styled-list">
+                        <li><a href="#chronologie">Frise Chronologique</a></li>
+                        <li><a href="#tableau-conflits">Tableau des Conflits</a></li>
+                        <li><a href="#archives">Archives Photos</a></li>
+                        <li><a href="#documentaire">Documentaire Vidéo</a></li>
+                        <li><a href="#carte">Carte Interactive</a></li>
+                    </ul>
+
+                    <hr>
+
+                    <h4>📖 Légende</h4>
+                    <ul>
+                        <li>
+                            <span class="badge badge-brown">WWI</span>
+                            — Première Guerre Mondiale
+                        </li>
+                        <li>
+                            <span class="badge badge-gold">WWII</span>
+                            — Seconde Guerre Mondiale
+                        </li>
+                        <li>
+                            <span class="badge badge-outline">Guerre Froide</span>
+                            — Période 1947–1991
+                        </li>
+                    </ul>
+
+                    <hr>
+
+                    <h4>📚 À Lire Aussi</h4>
+                    <p>
+                        <small>
+                            Consulter notre <a href="formulaire.html#biblio">bibliographie complète</a>
+                            pour approfondir vos connaissances.
+                        </small>
+                    </p>
+
+                    <hr>
+
+                    <h4>🤝 Contribuer</h4>
+                    <p>
+                        <small>
+                            Vous possédez des archives familiales ?
+                            <a href="formulaire.html">Contactez-nous</a>
+                            pour enrichir nos collections.
+                        </small>
+                    </p>
+
+                    <hr>
+
+                    <h5>Partager</h5>
+                    <p><small>
+                        Diffusez la connaissance historique autour de vous.
+                        <br>
+                        <a href="mailto:?subject=HistoryHub%20—%20Chronologie&body=Découvrez%20ce%20musée%20virtuel%20d'histoire">Partager par email</a>
+                    </small></p>
+                </aside>
+
+            </div><!-- fin content-with-aside -->
+        </div><!-- fin container -->
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🏛️ HistoryHub</h4>
+                    <p>Musée Virtuel d'Histoire Contemporaine.</p>
+                    <p>
+                        <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a><br>
+                        <a href="tel:+33140201500">+33 1 40 20 15 00</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Hall d'Entrée</a></li>
+                        <li><a href="chronologie.html">Chronologie</a></li>
+                        <li><a href="formulaire.html">Don &amp; Bibliographie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ancres</h4>
+                    <ul>
+                        <li><a href="#chronologie">Frise chronologique</a></li>
+                        <li><a href="#archives">Archives photos</a></li>
+                        <li><a href="#carte">Carte Normandie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Sources</h4>
+                    <ul>
+                        <li><a href="https://www.openstreetmap.org" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></li>
+                        <li><a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">INA France</a></li>
+                        <li><a href="https://www.archives-nationales.culture.gouv.fr" target="_blank" rel="noopener noreferrer">Archives Nationales</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 <strong>HistoryHub</strong> — Contenu éducatif.
+                    <br>
+                    <small>Les archives présentées sont issues de fonds publics et domaine public.</small>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

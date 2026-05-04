@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HistoryHub — Formulaire de don pour soutenir le musée virtuel. Bibliographie historique recommandée.">
+    <meta name="author" content="HistoryHub Museum">
+    <meta name="keywords" content="don, soutien, musée, bibliographie, histoire contemporaine">
+    <title>HistoryHub — Soutenir le Musée &amp; Bibliographie</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header>
+        <div class="container">
+            <a href="index.html" id="site-logo">
+                <span class="logo-icon">🏛️</span>
+                <div>
+                    <h1>HistoryHub</h1>
+                    <span class="logo-tagline">Musée Virtuel d'Histoire Contemporaine</span>
+                </div>
+            </a>
+
+            <nav id="main-nav" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Hall d'Entrée</a></li>
+                    <li><a href="chronologie.html">Chronologie &amp; Archives</a></li>
+                    <li><a href="formulaire.html" class="active">Soutenir le Musée</a></li>
+                    <li><a href="index.html#guide-audio">Guide Audio</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================== HERO PAGE ===================== -->
+    <section id="hero">
+        <div class="container">
+            <h6>Formulaire &amp; Ressources</h6>
+            <h2>Soutenez <mark>HistoryHub</mark></h2>
+            <p class="hero-subtitle">
+                <em>Votre don préserve la mémoire collective pour les générations futures.</em>
+            </p>
+            <div class="flex-gap" style="justify-content:center;">
+                <a href="#don" class="btn">Faire un Don</a>
+                <a href="#biblio" class="btn btn-outline">Bibliographie</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <div class="container">
+            <div class="content-with-aside">
+
+                <!-- ---- COLONNE PRINCIPALE ---- -->
+                <div>
+
+                    <!-- SECTION FORMULAIRE DE DON -->
+                    <section id="don">
+                        <div class="section-header">
+                            <h2>💝 Formulaire de Don</h2>
+                        </div>
+
+                        <p>
+                            <strong>HistoryHub</strong> est un projet <em>à but non lucratif</em>.
+                            Votre soutien financier nous permet de :
+                        </p>
+
+                        <ul>
+                            <li>Numériser de nouvelles archives historiques</li>
+                            <li>Maintenir et améliorer la plateforme</li>
+                            <li>Produire de nouveaux guides audio et documentaires</li>
+                            <li>Offrir un accès gratuit à tous les internautes</li>
+                        </ul>
+
+                        <br>
+
+                        <blockquote>
+                            « Préserver la mémoire, c'est garantir l'avenir. »
+                            <cite>— Direction d'HistoryHub</cite>
+                        </blockquote>
+
+                        <br>
+
+                        <!-- ===== FORMULAIRE ===== -->
+                        <div id="form-section">
+                            <h3>Vos Informations</h3>
+                            <h6>Tous les champs marqués <span style="color:var(--accent-light)">*</span> sont obligatoires</h6>
+                            <br>
+
+                            <form action="#" method="post" novalidate>
+
+                                <!-- GRILLE DE CHAMPS -->
+                                <div class="form-grid">
+
+                                    <!-- Prénom -->
+                                    <div class="form-group">
+                                        <label for="prenom">
+                                            Prénom <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="text"
+                                            id="prenom"
+                                            name="prenom"
+                                            placeholder="Votre prénom"
+                                            required
+                                            pattern="[A-Za-zÀ-ÿ\s\-]{2,50}"
+                                            autocomplete="given-name"
+                                        >
+                                    </div>
+
+                                    <!-- Nom -->
+                                    <div class="form-group">
+                                        <label for="nom">
+                                            Nom de famille <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="text"
+                                            id="nom"
+                                            name="nom"
+                                            placeholder="Votre nom"
+                                            required
+                                            pattern="[A-Za-zÀ-ÿ\s\-]{2,50}"
+                                            autocomplete="family-name"
+                                        >
+                                    </div>
+
+                                    <!-- Email -->
+                                    <div class="form-group">
+                                        <label for="email">
+                                            Adresse email <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="email"
+                                            id="email"
+                                            name="email"
+                                            placeholder="exemple@domaine.fr"
+                                            required
+                                            autocomplete="email"
+                                        >
+                                    </div>
+
+                                    <!-- Téléphone (optionnel) -->
+                                    <div class="form-group">
+                                        <label for="telephone">Téléphone</label>
+                                        <input
+                                            type="text"
+                                            id="telephone"
+                                            name="telephone"
+                                            placeholder="+33 6 XX XX XX XX"
+                                            pattern="[\+]?[0-9\s\-\(\)]{8,20}"
+                                            autocomplete="tel"
+                                        >
+                                    </div>
+
+                                    <!-- Mot de passe (espace membre) -->
+                                    <div class="form-group">
+                                        <label for="motdepasse">
+                                            Créer un mot de passe <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="password"
+                                            id="motdepasse"
+                                            name="motdepasse"
+                                            placeholder="Min. 8 caractères"
+                                            required
+                                            pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                                            autocomplete="new-password"
+                                        >
+                                    </div>
+
+                                    <!-- Date de naissance -->
+                                    <div class="form-group">
+                                        <label for="naissance">
+                                            Date de naissance <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="date"
+                                            id="naissance"
+                                            name="naissance"
+                                            required
+                                            min="1900-01-01"
+                                            max="2010-12-31"
+                                        >
+                                    </div>
+
+                                    <!-- Montant du don -->
+                                    <div class="form-group">
+                                        <label for="montant">
+                                            Montant du don (€) <span class="req">*</span>
+                                        </label>
+                                        <input
+                                            type="number"
+                                            id="montant"
+                                            name="montant"
+                                            placeholder="10"
+                                            required
+                                            min="1"
+                                            max="100000"
+                                            step="1"
+                                        >
+                                    </div>
+
+                                    <!-- Fréquence -->
+                                    <div class="form-group">
+                                        <label for="frequence">
+                                            Fréquence <span class="req">*</span>
+                                        </label>
+                                        <select id="frequence" name="frequence" required>
+                                            <option value="" disabled selected>Choisir…</option>
+                                            <option value="unique">Don unique</option>
+                                            <option value="mensuel">Mensuel</option>
+                                            <option value="trimestriel">Trimestriel</option>
+                                            <option value="annuel">Annuel</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Destination du don -->
+                                    <div class="form-group">
+                                        <label for="destination">
+                                            Affecter mon don à
+                                        </label>
+                                        <select id="destination" name="destination">
+                                            <option value="general">Fonds général</option>
+                                            <option value="numerisation">Numérisation d'archives</option>
+                                            <option value="education">Programmes éducatifs</option>
+                                            <option value="audio">Productions audio/vidéo</option>
+                                            <option value="tech">Infrastructure technique</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Pays -->
+                                    <div class="form-group">
+                                        <label for="pays">Pays de résidence</label>
+                                        <select id="pays" name="pays">
+                                            <option value="">Sélectionner…</option>
+                                            <option value="FR">France</option>
+                                            <option value="BE">Belgique</option>
+                                            <option value="CH">Suisse</option>
+                                            <option value="CA">Canada</option>
+                                            <option value="MA">Maroc</option>
+                                            <option value="DZ">Algérie</option>
+                                            <option value="TN">Tunisie</option>
+                                            <option value="SN">Sénégal</option>
+                                            <option value="other">Autre</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Découverte -->
+                                    <div class="form-group">
+                                        <label for="decouverte">Comment nous avez-vous découvert ?</label>
+                                        <select id="decouverte" name="decouverte">
+                                            <option value="">Sélectionner…</option>
+                                            <option value="recherche">Moteur de recherche</option>
+                                            <option value="reseau">Réseaux sociaux</option>
+                                            <option value="ami">Recommandation</option>
+                                            <option value="presse">Presse / Médias</option>
+                                            <option value="ecole">École / Université</option>
+                                            <option value="autre">Autre</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Newsletter -->
+                                    <div class="form-group" id="newsletter">
+                                        <label for="newsletter-choix">Abonnement newsletter</label>
+                                        <select id="newsletter-choix" name="newsletter">
+                                            <option value="oui">Oui, je m'abonne</option>
+                                            <option value="non">Non merci</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Message / Motivation -->
+                                    <div class="form-group full-width">
+                                        <label for="message">
+                                            Message ou motivation
+                                            <small>(facultatif)</small>
+                                        </label>
+                                        <textarea
+                                            id="message"
+                                            name="message"
+                                            placeholder="Pourquoi soutenez-vous HistoryHub ? Avez-vous des archives à nous partager ?"
+                                            maxlength="1000"
+                                        ></textarea>
+                                        <small>Maximum 1000 caractères</small>
+                                    </div>
+
+                                </div><!-- fin form-grid -->
+
+                                <hr>
+
+                                <!-- INFORMATIONS LÉGALES -->
+                                <h4>Informations Légales</h4>
+                                <p>
+                                    <small>
+                                        Vos données personnelles sont traitées conformément au
+                                        <strong>RGPD</strong>. Elles ne seront jamais revendues à des tiers.
+                                        En soumettant ce formulaire, vous acceptez nos
+                                        <a href="#cgv" target="_blank" rel="noopener noreferrer">conditions générales</a>.
+                                    </small>
+                                </p>
+
+                                <!-- BOUTONS -->
+                                <div class="form-actions">
+                                    <input type="submit" value="✅ Valider mon Don">
+                                    <input type="reset" value="🔄 Réinitialiser">
+                                </div>
+
+                            </form>
+                        </div><!-- fin form-section -->
+                    </section>
+
+                    <hr>
+
+                    <!-- TABLEAU DES CONTREPARTIES -->
+                    <section id="contreparties">
+                        <div class="section-header">
+                            <h2>🎁 Contreparties par Palier</h2>
+                        </div>
+
+                        <p>
+                            En guise de remerciement, chaque donateur reçoit des
+                            <em>avantages exclusifs</em> selon le montant offert :
+                        </p>
+
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Palier</th>
+                                        <th>Montant</th>
+                                        <th colspan="3">Avantages inclus</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>🥉 Bronze</strong></td>
+                                        <td>10 € – 49 €</td>
+                                        <td>Accès membres</td>
+                                        <td>Newsletter</td>
+                                        <td>—</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>🥈 Argent</strong></td>
+                                        <td>50 € – 199 €</td>
+                                        <td>Accès membres</td>
+                                        <td>Newsletter</td>
+                                        <td>Collections complètes</td>
+                                    </tr>
+                                    <tr>
+                                        <td rowspan="2"><strong>🥇 Or</strong></td>
+                                        <td>200 € – 999 €</td>
+                                        <td colspan="2">Tous avantages Argent</td>
+                                        <td>Certificat nominatif</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>+ Options</em></td>
+                                        <td colspan="3">Visioconférence avec un historien</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>💎 Mécène</strong></td>
+                                        <td>1 000 € et +</td>
+                                        <td colspan="2">Tous avantages précédents</td>
+                                        <td>Nom dans les archives</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="5">
+                                            <em>
+                                                Tous les dons font l'objet d'un reçu fiscal.
+                                                Déduction possible à hauteur de 66% pour les résidents français.
+                                            </em>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </section>
+
+                    <hr>
+
+                    <!-- BIBLIOGRAPHIE -->
+                    <section id="biblio">
+                        <div class="section-header">
+                            <h2>📚 Bibliographie Recommandée</h2>
+                        </div>
+
+                        <p>
+                            Notre comité scientifique a sélectionné les ouvrages de référence
+                            pour approfondir votre connaissance de l'<strong>histoire contemporaine</strong>.
+                            Ces travaux ont également servi de sources à nos expositions.
+                        </p>
+
+                        <br>
+
+                        <!-- LISTE NON ORDONNÉE : catégories -->
+                        <h3>Catégories</h3>
+                        <ul>
+                            <li>Guerres mondiales et conflits armés</li>
+                            <li>Totalitarismes et régimes autoritaires</li>
+                            <li>Guerre Froide et géopolitique</li>
+                            <li>Décolonisation et indépendances</li>
+                            <li>Droits de l'Homme et humanitaire</li>
+                        </ul>
+
+                        <br>
+
+                        <!-- BIBLIOGRAPHIE ORDONNÉE -->
+                        <h3>Ouvrages de Référence</h3>
+                        <br>
+
+                        <ol class="biblio-list">
+                            <li>
+                                <span class="biblio-num">[1]</span>
+                                <span class="biblio-authors">Keegan, John.</span>
+                                <span class="biblio-title">« La Première Guerre Mondiale »</span>
+                                <span class="badge badge-brown">Guerres</span>
+                                <span class="biblio-meta">Éd. Perrin, 2003 — ISBN : 978-2-262-01824-0</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[2]</span>
+                                <span class="biblio-authors">Beevor, Antony.</span>
+                                <span class="biblio-title">« La Seconde Guerre Mondiale »</span>
+                                <span class="badge badge-brown">Guerres</span>
+                                <span class="biblio-meta">Éd. Calmann-Lévy, 2012 — ISBN : 978-2-7021-4373-5</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[3]</span>
+                                <span class="biblio-authors">Hobsbawm, Eric.</span>
+                                <span class="biblio-title">« L'Âge des Extrêmes : Histoire du Court XXe Siècle »</span>
+                                <span class="badge badge-gold">Essentiel</span>
+                                <span class="biblio-meta">Éd. Complexe / Le Monde diplomatique, 1999</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[4]</span>
+                                <span class="biblio-authors">Furet, François.</span>
+                                <span class="biblio-title">« Le Passé d'une Illusion : Essai sur l'Idée Communiste au XXe Siècle »</span>
+                                <span class="badge badge-brown">Totalitarismes</span>
+                                <span class="biblio-meta">Éd. Robert Laffont, 1995 — Prix Médicis essai</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[5]</span>
+                                <span class="biblio-authors">Westad, Odd Arne.</span>
+                                <span class="biblio-title">« La Guerre Froide : Une Histoire Mondiale »</span>
+                                <span class="badge badge-outline">Guerre Froide</span>
+                                <span class="biblio-meta">Éd. Payot, 2020 — ISBN : 978-2-228-92458-0</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[6]</span>
+                                <span class="biblio-authors">Ageron, Charles-Robert.</span>
+                                <span class="biblio-title">« La Décolonisation Française »</span>
+                                <span class="badge badge-outline">Décolonisation</span>
+                                <span class="biblio-meta">Éd. Armand Colin, 1991</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[7]</span>
+                                <span class="biblio-authors">Lacouture, Jean.</span>
+                                <span class="biblio-title">« De Gaulle : Le Souverain (1959–1970) »</span>
+                                <span class="badge badge-brown">France</span>
+                                <span class="biblio-meta">Éd. du Seuil, 1986</span>
+                            </li>
+                            <li>
+                                <span class="biblio-num">[8]</span>
+                                <span class="biblio-authors">Snyder, Timothy.</span>
+                                <span class="biblio-title">« Terres de Sang : L'Europe entre Hitler et Staline »</span>
+                                <span class="badge badge-gold">Essentiel</span>
+                                <span class="biblio-meta">Éd. Gallimard, 2012 — ISBN : 978-2-07-013383-5</span>
+                            </li>
+                        </ol>
+
+                        <br>
+
+                        <!-- TABLE DES RESSOURCES EN LIGNE -->
+                        <h3>Ressources Numériques</h3>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th rowspan="2">Institution</th>
+                                        <th colspan="2">Accès</th>
+                                        <th rowspan="2">Langue</th>
+                                    </tr>
+                                    <tr>
+                                        <th>Type</th>
+                                        <th>Gratuit</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">
+                                                <strong>Gallica — BnF</strong>
+                                            </a>
+                                        </td>
+                                        <td>Archives numérisées</td>
+                                        <td><span class="badge badge-gold">Oui</span></td>
+                                        <td>FR</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">
+                                                <strong>Europeana</strong>
+                                            </a>
+                                        </td>
+                                        <td>Patrimoine européen</td>
+                                        <td><span class="badge badge-gold">Oui</span></td>
+                                        <td>Multi</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <a href="https://www.loc.gov/collections" target="_blank" rel="noopener noreferrer">
+                                                <strong>Bibliothèque du Congrès</strong>
+                                            </a>
+                                        </td>
+                                        <td>Photos &amp; Documents</td>
+                                        <td><span class="badge badge-gold">Oui</span></td>
+                                        <td>EN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">
+                                                <strong>INA — France</strong>
+                                            </a>
+                                        </td>
+                                        <td>Archives audiovisuelles</td>
+                                        <td><span class="badge badge-brown">Partiel</span></td>
+                                        <td>FR</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <a href="https://www.ushmm.org" target="_blank" rel="noopener noreferrer">
+                                                <strong>United States Holocaust Memorial Museum</strong>
+                                            </a>
+                                        </td>
+                                        <td>Archives Shoah</td>
+                                        <td><span class="badge badge-gold">Oui</span></td>
+                                        <td>EN / Multi</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="4">
+                                            <em>
+                                                Liste non exhaustive. Mis à jour : mai 2026.
+                                                Les liens s'ouvrent dans un nouvel onglet.
+                                            </em>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </section>
+
+                </div><!-- fin colonne principale -->
+
+                <!-- ---- ASIDE ---- -->
+                <aside aria-label="Résumé et navigation">
+                    <h3>💡 Pourquoi Donner ?</h3>
+
+                    <ul class="styled-list">
+                        <li>Préserver la mémoire collective</li>
+                        <li>Financer la numérisation</li>
+                        <li>Soutenir l'éducation gratuite</li>
+                        <li>Encourager la recherche historique</li>
+                    </ul>
+
+                    <hr>
+
+                    <h4>📋 Navigation</h4>
+                    <ul class="styled-list">
+                        <li><a href="#don">Formulaire de don</a></li>
+                        <li><a href="#contreparties">Contreparties</a></li>
+                        <li><a href="#biblio">Bibliographie</a></li>
+                    </ul>
+
+                    <hr>
+
+                    <h4>📞 Dons par Virement</h4>
+                    <p>
+                        <small>
+                            Pour les dons importants ou institutionnels,
+                            contactez directement notre service mécénat :
+                        </small>
+                    </p>
+                    <p>
+                        <a href="mailto:mecenat@historyhub.fr">mecenat@historyhub.fr</a>
+                        <br>
+                        <a href="tel:+33140201501">+33 1 40 20 15 01</a>
+                    </p>
+
+                    <hr>
+
+                    <h4>🔒 Sécurité</h4>
+                    <p>
+                        <small>
+                            Vos données sont protégées par chiffrement
+                            <strong>SSL/TLS</strong>. Aucune donnée bancaire
+                            n'est stockée sur nos serveurs.
+                        </small>
+                    </p>
+
+                    <hr>
+
+                    <h5>Retour aux collections</h5>
+                    <a href="chronologie.html" class="btn btn-outline" style="width:100%; text-align:center; font-size:0.85rem; margin-top:0.5rem;">
+                        Chronologie →
+                    </a>
+                </aside>
+
+            </div><!-- fin content-with-aside -->
+        </div><!-- fin container -->
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer id="cgv">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🏛️ HistoryHub</h4>
+                    <p>Association loi 1901 — SIREN : 000 000 000</p>
+                    <p>
+                        <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a><br>
+                        <a href="tel:+33140201500">+33 1 40 20 15 00</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Hall d'Entrée</a></li>
+                        <li><a href="chronologie.html">Chronologie</a></li>
+                        <li><a href="formulaire.html">Don &amp; Bibliographie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#cgv">Conditions générales</a></li>
+                        <li><a href="#cgv">Politique RGPD</a></li>
+                        <li><a href="#cgv">Mentions légales</a></li>
+                        <li><a href="mailto:dpo@historyhub.fr">DPO — Vie privée</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica BnF</a></li>
+                        <li><a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">Europeana</a></li>
+                        <li><a href="https://www.loc.gov" target="_blank" rel="noopener noreferrer">Bibliothèque du Congrès</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 <strong>HistoryHub</strong> — Association à but non lucratif.
+                    <br>
+                    <small>
+                        Reçus fiscaux délivrés conformément à l'article 200 du Code Général des Impôts.
+                    </small>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
