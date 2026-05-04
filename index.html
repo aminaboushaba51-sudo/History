@@ -3,456 +3,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HistoryHub — Musée Virtuel d'Histoire Contemporaine. Archives numériques, frises chronologiques et analyses historiques.">
-    <meta name="author" content="HistoryHub Museum">
-    <meta name="keywords" content="histoire, musée virtuel, archives, chronologie, XXe siècle">
+    <meta name="description" content="HistoryHub — Musée Virtuel d'Histoire Contemporaine. Archives numériques du XXe siècle.">
     <title>HistoryHub — Hall d'Entrée</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<header><div class="container">
+    <a href="index.html" id="site-logo"><span>🏛️</span><div><h1>HistoryHub</h1><span class="logo-sub">Musée Virtuel d'Histoire Contemporaine</span></div></a>
+    <nav id="main-nav"><ul>
+        <li><a href="index.html" class="active">Hall d'Entrée</a></li>
+        <li><a href="chronologie.html">Chronologie &amp; Archives</a></li>
+        <li><a href="#guide-audio">Guide Audio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+</div></header>
 
-    <!-- ===================== EN-TÊTE ===================== -->
-    <header>
-        <div class="container">
-            <a href="index.html" id="site-logo">
-                <span class="logo-icon">🏛️</span>
-                <div>
-                    <h1>HistoryHub</h1>
-                    <span class="logo-tagline">Musée Virtuel d'Histoire Contemporaine</span>
-                </div>
-            </a>
+<section id="hero"><div class="container">
+    <h6>Bienvenue dans nos collections</h6>
+    <h2>Explorez l'Histoire du <mark>XXe Siècle</mark></h2>
+    <p class="hero-sub"><em>Archives numériques uniques au service de la mémoire collective.</em></p>
+    <div class="flex tc"><a href="chronologie.html" class="btn">Voir la Chronologie</a> <a href="#expositions" class="btn btn-o">Nos Expositions</a></div>
+</div></section>
 
-            <!-- Navigation principale -->
-            <nav id="main-nav" aria-label="Navigation principale">
-                <ul>
-                    <li><a href="index.html" class="active">Hall d'Entrée</a></li>
-                    <li><a href="chronologie.html">Chronologie &amp; Archives</a></li>
-                    <li><a href="formulaire.html">Soutenir le Musée</a></li>
-                    <li><a href="#guide-audio">Guide Audio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<main><div class="container"><div class="layout"><div>
 
-    <!-- ===================== HERO ===================== -->
-    <section id="hero">
-        <div class="container">
-            <h6>Bienvenue dans nos collections</h6>
-            <h2>Explorez l'Histoire du <mark>XXe Siècle</mark></h2>
-            <p class="hero-subtitle">
-                <em>Des archives numériques uniques au service de la mémoire collective.</em><br>
-                Découvrez conflits, révolutions et avancées qui ont façonné notre monde.
-            </p>
-            <div class="flex-gap" style="justify-content:center;">
-                <a href="chronologie.html" class="btn">Voir la Chronologie</a>
-                <a href="#expositions" class="btn btn-outline">Nos Expositions</a>
-            </div>
-        </div>
-    </section>
+<section id="a-propos">
+    <h2>Notre Mission</h2>
+    <article>
+        <h3>Un Musée Numérique pour Tous</h3>
+        <p><strong>HistoryHub</strong> est une plateforme éducative dédiée à la <em>préservation</em> et à la diffusion des archives historiques du <mark>XXe siècle</mark>. Chaque document est <b>soigneusement authentifié</b> par notre comité d'historiens spécialisés.<br><small>Sources : Archives Nationales, Bibliothèque du Congrès, Société des Nations.</small></p>
+    </article>
+    <article>
+        <h3>Nos Collections Phares</h3>
+        <blockquote>« Ceux qui ne se souviennent pas du passé sont condamnés à le répéter. »<cite>— George Santayana, <i>La Raison dans le sens commun</i>, 1905</cite></blockquote>
+        <p>Nos archives couvrent de <strong>1914</strong> à <strong>2001</strong> : <mark>51 500+ documents numérisés</mark>, authentifiés et contextualisés.</p>
+    </article>
+</section>
 
-    <!-- ===================== CONTENU PRINCIPAL ===================== -->
-    <main>
-        <div class="container">
+<hr>
 
-            <!-- Layout principal + aside -->
-            <div class="content-with-aside">
+<section id="expositions">
+    <h2>Expositions Permanentes</h2>
+    <div class="cards">
+        <div class="card"><h4>⚔️ La Grande Guerre</h4><span class="b bb">1914–1918</span><p>Photographies, cartes et témoignages des soldats.<br><small>8 200 documents</small></p><a href="chronologie.html#ww1">Explorer →</a></div>
+        <div class="card"><h4>🌍 Seconde Guerre Mondiale</h4><span class="b bg">1939–1945</span><p>Du Blitzkrieg au Procès de Nuremberg.<br><small>15 400 documents</small></p><a href="chronologie.html#ww2">Explorer →</a></div>
+        <div class="card"><h4>☢️ Guerre Froide</h4><span class="b bo">1947–1991</span><p>Course aux armements et conquête de l'espace.<br><small>12 800 documents</small></p><a href="chronologie.html#cold-war">Explorer →</a></div>
+        <div class="card"><h4>🕊️ Décolonisation</h4><span class="b bb">1945–1975</span><p>L'émergence des nations africaines et asiatiques.<br><small>6 700 documents</small></p><a href="chronologie.html">Explorer →</a></div>
+    </div>
+</section>
 
-                <!-- ---- COLONNE PRINCIPALE ---- -->
-                <div>
+<hr>
 
-                    <!-- Section : À propos du musée -->
-                    <section id="a-propos">
-                        <div class="section-header">
-                            <h2>Notre Mission</h2>
-                        </div>
+<section id="stats">
+    <h2>Collections en Chiffres</h2>
+    <div class="tw"><table>
+        <thead><tr><th colspan="2">Domaine</th><th>Documents</th><th>Période</th><th>Accès</th></tr></thead>
+        <tbody>
+            <tr><td class="rh" rowspan="2">Conflits<br>Mondiaux</td><td><strong>1ère Guerre Mondiale</strong></td><td>8 200</td><td>1914–1918</td><td><span class="b bg">Gratuit</span></td></tr>
+            <tr><td><strong>2e Guerre Mondiale</strong></td><td>15 400</td><td>1939–1945</td><td><span class="b bg">Gratuit</span></td></tr>
+            <tr><td class="rh" rowspan="2">Guerre<br>Froide</td><td><strong>Guerre Froide</strong></td><td>12 800</td><td>1947–1991</td><td><span class="b bb">Membre</span></td></tr>
+            <tr><td><strong>Course à l'Espace</strong></td><td>4 600</td><td>1957–1972</td><td><span class="b bb">Membre</span></td></tr>
+            <tr><td class="rh" rowspan="2">Mouvements<br>Sociaux</td><td><strong>Décolonisation</strong></td><td>6 700</td><td>1945–1975</td><td><span class="b bg">Gratuit</span></td></tr>
+            <tr><td><strong>Droits Civiques</strong></td><td>3 800</td><td>1950–1970</td><td><span class="b bg">Gratuit</span></td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="2"><em>Total numérisé</em></td><td><strong>51 500+</strong></td><td colspan="2">Mis à jour : mai 2026</td></tr></tfoot>
+    </table></div>
+</section>
 
-                        <article>
-                            <h3>Un Musée Numérique pour Tous</h3>
-                            <p class="lead-text">
-                                <strong>HistoryHub</strong> est une plateforme éducative dédiée à la préservation
-                                et à la diffusion des archives historiques du <mark>XXe siècle</mark>.
-                                Notre mission est de rendre l'histoire contemporaine accessible à tous,
-                                à travers des documents d'époque, des frises chronologiques interactives
-                                et des analyses approfondies.
-                            </p>
-                            <p>
-                                Fondé sur les principes de <em>rigueur académique</em> et d'<em>accessibilité numérique</em>,
-                                notre musée virtuel offre une expérience immersive unique.
-                                Chaque document est <b>soigneusement authentifié</b> par notre comité
-                                d'historiens spécialisés.
-                            </p>
-                            <hr>
-                            <p>
-                                <small>Sources : Archives nationales, Bibliothèque du Congrès, Archives de la Société des Nations.</small>
-                            </p>
-                        </article>
+<hr>
 
-                        <article>
-                            <h3>Nos Collections Phares</h3>
-                            <p>
-                                Nos collections couvrent les grandes périodes de l'histoire contemporaine,
-                                des tranchées de la Première Guerre Mondiale jusqu'à la chute du Mur de Berlin
-                                et la dissolution de l'URSS en <strong>1991</strong>.
-                            </p>
+<section id="guide-audio">
+    <h2>🎧 Guide Audio</h2>
+    <div id="audio-box">
+        <h3>Épisode 1 — Introduction au Musée</h3>
+        <h4>Présenté par <em>Dr. Sophie Marlène</em>, conservatrice en chef</h4>
+        <p>Bienvenue dans le <strong>guide audio d'HistoryHub</strong>. Découvrez nos collections et méthodes d'archivage numérique.</p>
+        <audio controls>
+            <source src="medias/guide-01.mp3" type="audio/mpeg">
+            <source src="medias/guide-01.ogg" type="audio/ogg">
+            <p>Votre navigateur ne supporte pas l'audio. <a href="medias/guide-01.mp3">Télécharger</a>.</p>
+        </audio>
+        <small>Durée : 12 min 34 s — Format : MP3 — Langue : Français</small>
+        <hr>
+        <h5>Autres épisodes disponibles</h5>
+        <ul>
+            <li>Épisode 2 — Les origines de la Grande Guerre <small>(18 min)</small></li>
+            <li>Épisode 3 — La montée des totalitarismes <small>(22 min)</small></li>
+            <li>Épisode 4 — La Résistance et la Libération <small>(15 min)</small></li>
+        </ul>
+    </div>
+</section>
 
-                            <blockquote>
-                                « Ceux qui ne se souviennent pas du passé sont condamnés à le répéter. »
-                                <cite>— George Santayana, <em>La Raison dans le sens commun</em>, 1905</cite>
-                            </blockquote>
+<hr>
 
-                            <p>
-                                Notre équipe de conservateurs travaille sans relâche pour numériser et
-                                contextualiser chaque pièce d'archive. À ce jour, notre base de données
-                                contient plus de <mark>45 000 documents numérisés</mark>.
-                            </p>
-                        </article>
-                    </section>
+<section id="liens">
+    <h2>Ressources Extérieures</h2>
+    <ol>
+        <li><a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">Institut National de l'Audiovisuel (INA)</a> — Archives audiovisuelles françaises</li>
+        <li><a href="https://www.archives-nationales.culture.gouv.fr" target="_blank" rel="noopener noreferrer">Archives Nationales de France</a> — Documents officiels</li>
+        <li><a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">Europeana</a> — Patrimoine culturel européen numérisé</li>
+        <li><a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica — BnF</a> — Bibliothèque nationale de France</li>
+    </ol>
+</section>
 
-                    <hr>
+</div>
 
-                    <!-- Section : Expositions en vedette -->
-                    <section id="expositions">
-                        <div class="section-header">
-                            <h2>Expositions Permanentes</h2>
-                        </div>
+<aside aria-label="Informations pratiques">
+    <h3>📍 Infos Pratiques</h3>
+    <p>Entièrement <strong>en ligne</strong>, 24h/24, 7j/7.</p>
+    <hr>
+    <h4>🕐 Support</h4>
+    <ul><li><strong>Lun–Ven :</strong> 9h–18h</li><li><strong>Sam :</strong> 10h–16h</li><li><strong>Dim :</strong> Fermé</li></ul>
+    <hr>
+    <h4>📞 Contact</h4>
+    <p>Tél : <a href="tel:+33140201500">+33 1 40 20 15 00</a></p>
+    <p>Email : <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a></p>
+    <p>Presse : <a href="mailto:presse@historyhub.fr">presse@historyhub.fr</a></p>
+    <hr>
+    <h5>Navigation Rapide</h5>
+    <ul>
+        <li><a href="chronologie.html">Chronologie</a></li>
+        <li><a href="chronologie.html#archives">Archives photos</a></li>
+        <li><a href="chronologie.html#don">Faire un don</a></li>
+        <li><a href="#guide-audio">Guide audio</a></li>
+    </ul>
+</aside>
 
-                        <div class="cards-grid">
-                            <div class="card">
-                                <h4>⚔️ La Grande Guerre</h4>
-                                <span class="badge badge-brown">1914–1918</span>
-                                <p>
-                                    Photographies, cartes et témoignages des soldats des deux camps.
-                                    <br>
-                                    <small>Collection : 8 200 documents</small>
-                                </p>
-                                <a href="chronologie.html#ww1">Explorer →</a>
-                            </div>
+</div></div></main>
 
-                            <div class="card">
-                                <h4>🌍 Seconde Guerre Mondiale</h4>
-                                <span class="badge badge-gold">1939–1945</span>
-                                <p>
-                                    Du pacte Molotov-Ribbentrop au Procès de Nuremberg,
-                                    revivez les moments décisifs de ce conflit mondial.
-                                    <br>
-                                    <small>Collection : 15 400 documents</small>
-                                </p>
-                                <a href="chronologie.html#ww2">Explorer →</a>
-                            </div>
-
-                            <div class="card">
-                                <h4>☢️ Guerre Froide</h4>
-                                <span class="badge badge-outline">1947–1991</span>
-                                <p>
-                                    La course aux armements, la crise de Cuba et la conquête de l'espace :
-                                    deux superpuissances face à face.
-                                    <br>
-                                    <small>Collection : 12 800 documents</small>
-                                </p>
-                                <a href="chronologie.html#cold-war">Explorer →</a>
-                            </div>
-
-                            <div class="card">
-                                <h4>🕊️ Décolonisation</h4>
-                                <span class="badge badge-brown">1945–1975</span>
-                                <p>
-                                    L'émergence des nations africaines et asiatiques sur la scène internationale.
-                                    <br>
-                                    <small>Collection : 6 700 documents</small>
-                                </p>
-                                <a href="chronologie.html">Explorer →</a>
-                            </div>
-                        </div>
-                    </section>
-
-                    <hr>
-
-                    <!-- Section : Tableau des statistiques -->
-                    <section id="stats">
-                        <div class="section-header">
-                            <h2>Nos Collections en Chiffres</h2>
-                        </div>
-
-                        <div class="table-wrapper">
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th colspan="2">Domaine historique</th>
-                                        <th>Documents</th>
-                                        <th>Période</th>
-                                        <th>Accès</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td class="row-header" rowspan="2">Conflits<br>Mondiaux</td>
-                                        <td><strong>Première Guerre Mondiale</strong></td>
-                                        <td>8 200</td>
-                                        <td>1914–1918</td>
-                                        <td><span class="badge badge-gold">Gratuit</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td><strong>Seconde Guerre Mondiale</strong></td>
-                                        <td>15 400</td>
-                                        <td>1939–1945</td>
-                                        <td><span class="badge badge-gold">Gratuit</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td class="row-header" rowspan="2">Période<br>Froide</td>
-                                        <td><strong>Guerre Froide</strong></td>
-                                        <td>12 800</td>
-                                        <td>1947–1991</td>
-                                        <td><span class="badge badge-brown">Membre</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td><strong>Course à l'Espace</strong></td>
-                                        <td>4 600</td>
-                                        <td>1957–1972</td>
-                                        <td><span class="badge badge-brown">Membre</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td class="row-header" rowspan="2">Mouvements<br>Sociaux</td>
-                                        <td><strong>Décolonisation</strong></td>
-                                        <td>6 700</td>
-                                        <td>1945–1975</td>
-                                        <td><span class="badge badge-gold">Gratuit</span></td>
-                                    </tr>
-                                    <tr>
-                                        <td><strong>Droits Civiques</strong></td>
-                                        <td>3 800</td>
-                                        <td>1950–1970</td>
-                                        <td><span class="badge badge-gold">Gratuit</span></td>
-                                    </tr>
-                                </tbody>
-                                <tfoot>
-                                    <tr>
-                                        <td colspan="2"><em>Total des archives numérisées</em></td>
-                                        <td><strong>51 500+</strong></td>
-                                        <td colspan="2">Mis à jour : mai 2026</td>
-                                    </tr>
-                                </tfoot>
-                            </table>
-                        </div>
-                    </section>
-
-                    <hr>
-
-                    <!-- Section : Guide Audio -->
-                    <section id="guide-audio">
-                        <div class="section-header">
-                            <h2>🎧 Guide Audio</h2>
-                        </div>
-
-                        <div id="audio-section">
-                            <h3>Présentation du Musée — Épisode 1</h3>
-                            <h4>Introduction à l'Histoire Contemporaine</h4>
-
-                            <p>
-                                Bienvenue dans le <strong>guide audio d'HistoryHub</strong>.
-                                Notre conservatrice en chef, <em>Dr. Sophie Marlène</em>, vous présente
-                                les collections et les méthodes d'archivage utilisées dans ce musée.
-                            </p>
-
-                            <!-- Balise audio avec contrôles -->
-                            <audio controls>
-                                <source src="medias/guide-episode-01.mp3" type="audio/mpeg">
-                                <source src="medias/guide-episode-01.ogg" type="audio/ogg">
-                                <p>
-                                    Votre navigateur ne supporte pas l'élément audio.
-                                    <a href="medias/guide-episode-01.mp3">Télécharger le fichier audio</a>.
-                                </p>
-                            </audio>
-
-                            <p>
-                                <small>Durée : 12 min 34 s — Format : MP3 — Langue : Français</small>
-                            </p>
-
-                            <hr>
-
-                            <h4>Autres Épisodes Disponibles</h4>
-                            <ul class="styled-list">
-                                <li>Épisode 2 — Les origines de la Grande Guerre (18 min)</li>
-                                <li>Épisode 3 — La montée des totalitarismes (22 min)</li>
-                                <li>Épisode 4 — La Résistance et la Libération (15 min)</li>
-                                <li>Épisode 5 — La Guerre Froide expliquée (25 min)</li>
-                            </ul>
-                        </div>
-                    </section>
-
-                    <hr>
-
-                    <!-- Section : Liens utiles -->
-                    <section id="liens">
-                        <div class="section-header">
-                            <h2>Ressources Extérieures</h2>
-                        </div>
-
-                        <p>Nous collaborons avec les plus grandes institutions historiques mondiales :</p>
-
-                        <ol>
-                            <li>
-                                <a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">
-                                    Institut National de l'Audiovisuel (INA)
-                                </a>
-                                — Archives audiovisuelles françaises
-                            </li>
-                            <li>
-                                <a href="https://www.archives-nationales.culture.gouv.fr" target="_blank" rel="noopener noreferrer">
-                                    Archives Nationales de France
-                                </a>
-                                — Documents officiels depuis le Moyen Âge
-                            </li>
-                            <li>
-                                <a href="https://www.loc.gov" target="_blank" rel="noopener noreferrer">
-                                    Bibliothèque du Congrès
-                                </a>
-                                — La plus grande bibliothèque du monde
-                            </li>
-                            <li>
-                                <a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">
-                                    Europeana
-                                </a>
-                                — Patrimoine culturel européen numérisé
-                            </li>
-                        </ol>
-                    </section>
-
-                </div><!-- fin colonne principale -->
-
-                <!-- ---- ASIDE : INFOS PRATIQUES ---- -->
-                <aside aria-label="Informations pratiques">
-                    <h3>📍 Infos Pratiques</h3>
-
-                    <h4>Accès au Musée</h4>
-                    <p>
-                        HistoryHub est entièrement <strong>en ligne</strong>,
-                        accessible 24h/24, 7j/7, sans inscription.
-                    </p>
-
-                    <hr>
-
-                    <h4>🕐 Horaires Support</h4>
-                    <ul>
-                        <li><strong>Lun–Ven :</strong> 9h–18h</li>
-                        <li><strong>Sam :</strong> 10h–16h</li>
-                        <li><strong>Dim :</strong> Fermé</li>
-                    </ul>
-
-                    <hr>
-
-                    <h4>📞 Contact</h4>
-                    <p>
-                        Téléphone :
-                        <a href="tel:+33140201500">+33 1 40 20 15 00</a>
-                    </p>
-                    <p>
-                        Email :
-                        <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a>
-                    </p>
-                    <p>
-                        Presse :
-                        <a href="mailto:presse@historyhub.fr">presse@historyhub.fr</a>
-                    </p>
-
-                    <hr>
-
-                    <h4>🔗 Accès Rapide</h4>
-                    <ul class="styled-list">
-                        <li><a href="chronologie.html">Chronologie XXe s.</a></li>
-                        <li><a href="chronologie.html#archives">Archives photos</a></li>
-                        <li><a href="formulaire.html">Faire un don</a></li>
-                        <li><a href="formulaire.html#biblio">Bibliographie</a></li>
-                        <li><a href="#guide-audio">Guide audio</a></li>
-                    </ul>
-
-                    <hr>
-
-                    <h5>Newsletter</h5>
-                    <p>
-                        <small>
-                            Restez informé de nos nouvelles acquisitions et expositions temporaires.
-                        </small>
-                    </p>
-                    <a href="formulaire.html#newsletter" class="btn" style="width:100%; text-align:center; font-size:0.85rem;">
-                        S'inscrire
-                    </a>
-                </aside>
-
-            </div><!-- fin content-with-aside -->
-
-        </div><!-- fin container -->
-    </main>
-
-    <!-- ===================== PIED DE PAGE ===================== -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-grid">
-
-                <div class="footer-col">
-                    <h4>🏛️ HistoryHub</h4>
-                    <p>Musée Virtuel d'Histoire Contemporaine — Archives numériques du XXe siècle.</p>
-                    <p>
-                        <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a><br>
-                        <a href="tel:+33140201500">+33 1 40 20 15 00</a>
-                    </p>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Navigation</h4>
-                    <ul>
-                        <li><a href="index.html">Hall d'Entrée</a></li>
-                        <li><a href="chronologie.html">Chronologie</a></li>
-                        <li><a href="chronologie.html#archives">Archives</a></li>
-                        <li><a href="formulaire.html">Formulaire de Don</a></li>
-                        <li><a href="formulaire.html#biblio">Bibliographie</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Collections</h4>
-                    <ul>
-                        <li><a href="chronologie.html#ww1">Première Guerre Mondiale</a></li>
-                        <li><a href="chronologie.html#ww2">Seconde Guerre Mondiale</a></li>
-                        <li><a href="chronologie.html#cold-war">Guerre Froide</a></li>
-                        <li><a href="chronologie.html">Décolonisation</a></li>
-                        <li><a href="chronologie.html">Droits Civiques</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Partenaires</h4>
-                    <ul>
-                        <li>
-                            <a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">INA</a>
-                        </li>
-                        <li>
-                            <a href="https://www.archives-nationales.culture.gouv.fr" target="_blank" rel="noopener noreferrer">Archives Nationales</a>
-                        </li>
-                        <li>
-                            <a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">Europeana</a>
-                        </li>
-                        <li>
-                            <a href="https://www.loc.gov" target="_blank" rel="noopener noreferrer">Bibliothèque du Congrès</a>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-                <p>
-                    &copy; 2026 <strong>HistoryHub</strong> — Musée Virtuel d'Histoire Contemporaine.
-                    Tous droits réservés.
-                    <br>
-                    <small>
-                        Conception pédagogique &amp; intégration web.
-                        Contenu à titre éducatif.
-                    </small>
-                </p>
-            </div>
-        </div>
-    </footer>
-
+<footer id="contact"><div class="container">
+    <div class="fg2">
+        <div class="fc"><h4>🏛️ HistoryHub</h4><p>Musée Virtuel d'Histoire Contemporaine.</p><p><a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a><br><a href="tel:+33140201500">+33 1 40 20 15 00</a></p></div>
+        <div class="fc"><h4>Navigation</h4><ul><li><a href="index.html">Hall d'Entrée</a></li><li><a href="chronologie.html">Chronologie</a></li><li><a href="chronologie.html#don">Formulaire de Don</a></li><li><a href="chronologie.html#biblio">Bibliographie</a></li></ul></div>
+        <div class="fc"><h4>Partenaires</h4><ul><li><a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">INA France</a></li><li><a href="https://www.europeana.eu" target="_blank" rel="noopener noreferrer">Europeana</a></li><li><a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica BnF</a></li></ul></div>
+    </div>
+    <div class="fb"><p>&copy; 2026 <strong>HistoryHub</strong> — Contenu éducatif. <small>Archives issues de fonds publics et domaine public.</small></p></div>
+</div></footer>
 </body>
 </html>
