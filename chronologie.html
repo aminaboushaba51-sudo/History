@@ -3,190 +3,414 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HistoryHub — Chronologie du XXe siècle, archives photographiques, formulaire de don et bibliographie.">
+    <meta name="description" content="HistoryHub — Chronologie, archives photographiques, formulaire de don et bibliographie.">
     <title>HistoryHub — Chronologie &amp; Archives</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header><div class="container">
-    <a href="index.html" id="site-logo"><span>🏛️</span><div><h1>HistoryHub</h1><span class="logo-sub">Musée Virtuel d'Histoire Contemporaine</span></div></a>
-    <nav id="main-nav"><ul>
-        <li><a href="index.html">Hall d'Entrée</a></li>
-        <li><a href="chronologie.html" class="active">Chronologie &amp; Archives</a></li>
-        <li><a href="#don">Formulaire de Don</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-    </ul></nav>
-</div></header>
 
-<section id="hero"><div class="container">
-    <h6>Collections numérisées</h6>
-    <h2>Chronologie &amp; <mark>Archives du XXe Siècle</mark></h2>
-    <p class="hero-sub"><em>De 1914 à 2001 — les événements qui ont transformé notre monde.</em></p>
-    <div class="flex tc"><a href="#chronologie" class="btn">Voir la Frise</a> <a href="#archives" class="btn btn-o">Archives Photos</a></div>
-</div></section>
-
-<main><div class="container"><div class="layout"><div>
-
-<section id="chronologie">
-    <h2>📅 Frise Chronologique</h2>
-    <p>Le <strong>XXe siècle</strong> fut le siècle de tous les extrêmes : guerres mondiales, révolutions et conquête de l'espace.</p>
-    <ol class="tl">
-        <li><span class="yr">1914</span><span class="dot"></span><div class="ev" id="ww1"><strong>Début de la Première Guerre Mondiale</strong>L'assassinat de l'Archiduc François-Ferdinand déclenche un conflit continental. <span class="b bb">WWI</span></div></li>
-        <li><span class="yr">1918</span><span class="dot"></span><div class="ev"><strong>Armistice — Fin de la Grande Guerre</strong>Le <b>11 novembre à 11h</b>, les armes se taisent. Bilan : <mark>~18 millions de morts</mark>.</div></li>
-        <li><span class="yr">1939</span><span class="dot"></span><div class="ev" id="ww2"><strong>Début de la Seconde Guerre Mondiale</strong>L'invasion de la Pologne le <b>1er septembre 1939</b>. <span class="b bg">WWII</span></div></li>
-        <li><span class="yr">1944</span><span class="dot"></span><div class="ev"><strong>Débarquement en Normandie — D-Day</strong>Opération Overlord : <em>170 000 soldats alliés</em> débarquent en 24 heures.</div></li>
-        <li><span class="yr">1945</span><span class="dot"></span><div class="ev"><strong>Capitulation &amp; Bombe Atomique</strong>Mai : capitulation allemande. Août : bombes sur <i>Hiroshima</i> et <i>Nagasaki</i>.</div></li>
-        <li><span class="yr">1947</span><span class="dot"></span><div class="ev" id="cold-war"><strong>Début de la Guerre Froide</strong>La doctrine Truman divise le monde : <em>Est vs Ouest</em>. <span class="b bo">Guerre Froide</span></div></li>
-        <li><span class="yr">1969</span><span class="dot"></span><div class="ev"><strong>Apollo 11 — Premiers Pas sur la Lune</strong><mark>« Un petit pas pour l'homme, un bond de géant pour l'Humanité. »</mark></div></li>
-        <li><span class="yr">1989</span><span class="dot"></span><div class="ev"><strong>Chute du Mur de Berlin</strong>Le <b>9 novembre 1989</b>, la Guerre Froide touche à sa fin.</div></li>
-    </ol>
-</section>
-
-<hr>
-
-<section id="archives">
-    <h2>🖼️ Analyse d'Archives</h2>
-    <p>Chaque image est accompagnée d'une <em>légende contextualisée</em> par nos historiens.</p>
-    <div class="ag">
-        <figure>
-            <img src="images/liberation-paris.jpg" alt="Libération de Paris, août 1944, foule sur les Champs-Élysées" width="600" height="400" loading="lazy">
-            <figcaption><strong>Libération de Paris, août 1944.</strong> Des milliers de Parisiens acclament les troupes alliées.<br><small>© Archives Nationales — Domaine public</small></figcaption>
-        </figure>
-        <figure>
-            <img src="images/mur-berlin-1989.jpg" alt="Chute du Mur de Berlin, novembre 1989" width="600" height="400" loading="lazy">
-            <figcaption><strong>Chute du Mur de Berlin, 9 nov. 1989.</strong> Des milliers de Berlinois démantèlent le symbole de la division.<br><small>© Bundesarchiv — Licence Creative Commons</small></figcaption>
-        </figure>
-    </div>
-</section>
-
-<hr>
-
-<section id="conflits">
-    <h2>📊 Tableau des Grands Conflits</h2>
-    <div class="tw"><table>
-        <thead><tr><th>Conflit</th><th>Période</th><th colspan="2">Pertes humaines</th><th>Issue</th></tr></thead>
-        <tbody>
-            <tr><td><strong>1ère Guerre Mondiale</strong></td><td>1914–1918</td><td>~10M militaires</td><td>~8M civils</td><td>Traité de Versailles</td></tr>
-            <tr><td><strong>2e Guerre Mondiale</strong></td><td>1939–1945</td><td>~25M militaires</td><td>~55M civils</td><td>Capitulation des Axes</td></tr>
-            <tr><td rowspan="2"><strong>Conflits Guerre Froide</strong></td><td>1950–1953</td><td colspan="2">~4,5M victimes (Corée)</td><td>Armistice</td></tr>
-            <tr><td>1955–1975</td><td colspan="2">~3,5M victimes (Vietnam)</td><td>Réunification</td></tr>
-        </tbody>
-        <tfoot><tr><td colspan="5"><em>Sources : Encyclopædia Britannica, SIPRI, Archives ONU — Estimations historiques.</em></td></tr></tfoot>
-    </table></div>
-</section>
-
-<hr>
-
-<section id="video">
-    <h2>🎬 Documentaire</h2>
-    <h3>« Les Grandes Guerres : Comprendre pour ne pas oublier »</h3>
-    <p>Production HistoryHub en collaboration avec <b>l'Institut National de l'Audiovisuel</b>. <small>Durée : 28 min</small></p>
-    <div class="vw"><video controls poster="images/poster-doc.jpg">
-        <source src="medias/documentaire.mp4" type="video/mp4">
-        <source src="medias/documentaire.webm" type="video/webm">
-        <p>Votre navigateur ne supporte pas la vidéo. <a href="medias/documentaire.mp4">Télécharger</a>.</p>
-    </video></div>
-</section>
-
-<hr>
-
-<section id="carte">
-    <h2>🗺️ Carte — Plages du Débarquement</h2>
-    <p>Les cinq plages normandes : <b>Utah, Omaha, Gold, Juno, Sword</b> sur <mark>80 km</mark> de côtes.</p>
-    <div class="ifr"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-1.8066,49.2800,-0.1099,49.4500&amp;layer=mapnik" title="Carte OpenStreetMap — Plages du Débarquement, Normandie" loading="lazy" allowfullscreen></iframe></div>
-    <p><small>Carte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributeurs.</small></p>
-</section>
-
-<hr>
-
-<section id="don">
-    <h2>💝 Formulaire de Don</h2>
-    <p><strong>HistoryHub</strong> est un projet <em>à but non lucratif</em>. Votre soutien préserve la <mark>mémoire collective</mark>.</p>
-    <div id="form-box">
-        <h3>Vos Informations</h3>
-        <h6>Les champs <span style="color:var(--bl)">*</span> sont obligatoires</h6>
-        <form action="#" method="post" novalidate>
-            <div class="fg">
-                <div class="fi"><label for="prenom">Prénom <span class="r">*</span></label><input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required pattern="[A-Za-zÀ-ÿ\s\-]{2,50}" autocomplete="given-name"></div>
-                <div class="fi"><label for="nom">Nom <span class="r">*</span></label><input type="text" id="nom" name="nom" placeholder="Votre nom" required pattern="[A-Za-zÀ-ÿ\s\-]{2,50}" autocomplete="family-name"></div>
-                <div class="fi"><label for="email">Email <span class="r">*</span></label><input type="email" id="email" name="email" placeholder="exemple@domaine.fr" required autocomplete="email"></div>
-                <div class="fi"><label for="mdp">Mot de passe <span class="r">*</span></label><input type="password" id="mdp" name="mdp" placeholder="Min. 8 caractères" required pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}" autocomplete="new-password"></div>
-                <div class="fi"><label for="montant">Montant (€) <span class="r">*</span></label><input type="number" id="montant" name="montant" placeholder="10" required min="1" max="100000"></div>
-                <div class="fi"><label for="naissance">Date de naissance <span class="r">*</span></label><input type="date" id="naissance" name="naissance" required min="1900-01-01" max="2010-12-31"></div>
-                <div class="fi"><label for="frequence">Fréquence <span class="r">*</span></label>
-                    <select id="frequence" name="frequence" required>
-                        <option value="" disabled selected>Choisir…</option>
-                        <option value="unique">Don unique</option>
-                        <option value="mensuel">Mensuel</option>
-                        <option value="annuel">Annuel</option>
-                    </select>
-                </div>
-                <div class="fi"><label for="pays">Pays de résidence</label>
-                    <select id="pays" name="pays">
-                        <option value="FR">France</option>
-                        <option value="BE">Belgique</option>
-                        <option value="MA">Maroc</option>
-                        <option value="DZ">Algérie</option>
-                        <option value="TN">Tunisie</option>
-                        <option value="other">Autre</option>
-                    </select>
-                </div>
-                <div class="fi fw"><label for="message">Message <small>(facultatif)</small></label><textarea id="message" name="message" placeholder="Pourquoi soutenez-vous HistoryHub ?"></textarea></div>
+<!-- EN-TÊTE -->
+<header>
+    <div class="wrap">
+        <a href="index.html" id="logo">
+            <span>🏛️</span>
+            <div>
+                <h1>HistoryHub</h1>
+                <span class="tagline">Musée Virtuel d'Histoire Contemporaine</span>
             </div>
-            <div class="fa"><input type="submit" value="✅ Valider mon Don"> <input type="reset" value="🔄 Réinitialiser"></div>
-        </form>
+        </a>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">Hall d'Entrée</a></li>
+                <li><a href="chronologie.html" class="actif">Chronologie</a></li>
+                <li><a href="#don">Faire un Don</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HÉRO -->
+<section id="hero">
+    <div class="wrap">
+        <h6>Collections numérisées</h6>
+        <h2>Chronologie &amp; <mark>Archives du XXe Siècle</mark></h2>
+        <p class="accroche"><em>De 1914 à 1991 — les événements qui ont transformé notre monde.</em></p>
+        <a href="#chronologie" class="btn">La Frise</a>
+        <a href="#archives" class="btn btn-vide">Archives Photos</a>
     </div>
 </section>
 
-<hr>
+<!-- CONTENU PRINCIPAL -->
+<main>
+    <div class="wrap deux-col">
 
-<section id="biblio">
-    <h2>📚 Bibliographie</h2>
-    <h4>Ouvrages sélectionnés par notre comité scientifique :</h4>
-    <ol>
-        <li><strong>Keegan, John</strong> — <em>La Première Guerre Mondiale</em>. Éd. Perrin, 2003.</li>
-        <li><strong>Beevor, Antony</strong> — <em>La Seconde Guerre Mondiale</em>. Éd. Calmann-Lévy, 2012.</li>
-        <li><strong>Hobsbawm, Eric</strong> — <em>L'Âge des Extrêmes : Histoire du Court XXe Siècle</em>. Complexe, 1999.</li>
-        <li><strong>Westad, Odd Arne</strong> — <em>La Guerre Froide : Une Histoire Mondiale</em>. Payot, 2020.</li>
-        <li><strong>Snyder, Timothy</strong> — <em>Terres de Sang : L'Europe entre Hitler et Staline</em>. Gallimard, 2012.</li>
-    </ol>
-</section>
+        <!-- Colonne principale -->
+        <div>
 
-</div>
+            <!-- Chronologie (ol) -->
+            <section id="chronologie">
+                <h2>📅 Frise Chronologique</h2>
+                <p>Le <strong>XXe siècle</strong> : guerres mondiales, révolutions
+                    et conquête de l'espace.</p>
+                <ol class="frise">
+                    <li>
+                        <span class="annee">1914</span>
+                        <span class="point"></span>
+                        <div class="evt" id="ww1">
+                            <strong>Début de la Première Guerre Mondiale</strong>
+                            L'assassinat de l'Archiduc François-Ferdinand embrase l'Europe.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1918</span>
+                        <span class="point"></span>
+                        <div class="evt">
+                            <strong>Armistice — Fin de la Grande Guerre</strong>
+                            Le <b>11 novembre à 11h</b> : <mark>~18 millions de victimes</mark>.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1939</span>
+                        <span class="point"></span>
+                        <div class="evt" id="ww2">
+                            <strong>Début de la Seconde Guerre Mondiale</strong>
+                            L'invasion de la Pologne le <b>1er septembre 1939</b>.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1944</span>
+                        <span class="point"></span>
+                        <div class="evt">
+                            <strong>Débarquement en Normandie — D-Day</strong>
+                            <em>170 000 soldats alliés</em> débarquent le 6 juin 1944.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1945</span>
+                        <span class="point"></span>
+                        <div class="evt">
+                            <strong>Fin de la 2e Guerre Mondiale</strong>
+                            Capitulation de l'Allemagne, puis du Japon après
+                            <i>Hiroshima</i> et <i>Nagasaki</i>.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1947</span>
+                        <span class="point"></span>
+                        <div class="evt" id="gf">
+                            <strong>Début de la Guerre Froide</strong>
+                            La doctrine Truman divise le monde : <em>Est vs Ouest</em>.
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1969</span>
+                        <span class="point"></span>
+                        <div class="evt">
+                            <strong>Apollo 11 — Premiers Pas sur la Lune</strong>
+                            <mark>« Un petit pas pour l'homme, un bond de géant pour l'Humanité. »</mark>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="annee">1989</span>
+                        <span class="point"></span>
+                        <div class="evt">
+                            <strong>Chute du Mur de Berlin</strong>
+                            Le <b>9 novembre 1989</b> : fin de la Guerre Froide.
+                        </div>
+                    </li>
+                </ol>
+            </section>
 
-<aside aria-label="Navigation de page">
-    <h3>🧭 Navigation</h3>
-    <ul>
-        <li><a href="#chronologie">Frise chronologique</a></li>
-        <li><a href="#archives">Archives photos</a></li>
-        <li><a href="#conflits">Tableau des conflits</a></li>
-        <li><a href="#video">Documentaire vidéo</a></li>
-        <li><a href="#carte">Carte Normandie</a></li>
-        <li><a href="#don">Formulaire de don</a></li>
-        <li><a href="#biblio">Bibliographie</a></li>
-    </ul>
-    <hr>
-    <h4>📖 Légende</h4>
-    <ul>
-        <li><span class="b bb">WWI</span> — 1ère Guerre Mondiale</li>
-        <li><span class="b bg">WWII</span> — 2e Guerre Mondiale</li>
-        <li><span class="b bo">Guerre Froide</span></li>
-    </ul>
-    <hr>
-    <h4>📞 Contact</h4>
-    <p>Tél : <a href="tel:+33140201500">+33 1 40 20 15 00</a></p>
-    <p>Email : <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a></p>
-</aside>
+            <hr>
 
-</div></div></main>
+            <!-- Archives photos (figure + figcaption) -->
+            <section id="archives">
+                <h2>🖼️ Archives Photographiques</h2>
+                <p>Chaque image est <em>légendée et contextualisée</em> par nos historiens.</p>
+                <div class="galerie">
+                    <figure>
+                        <img src="images/liberation-paris.jpg"
+                             alt="Libération de Paris, août 1944"
+                             width="600" height="400" loading="lazy">
+                        <figcaption>
+                            <strong>Libération de Paris, août 1944.</strong>
+                            Des milliers de Parisiens acclament les troupes alliées.
+                            <br><small>© Archives Nationales — Domaine public</small>
+                        </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/mur-berlin.jpg"
+                             alt="Chute du Mur de Berlin, novembre 1989"
+                             width="600" height="400" loading="lazy">
+                        <figcaption>
+                            <strong>Mur de Berlin, 9 novembre 1989.</strong>
+                            Des Berlinois démantèlent le symbole de la division.
+                            <br><small>© Bundesarchiv — Creative Commons</small>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
 
-<footer><div class="container">
-    <div class="fg2">
-        <div class="fc"><h4>🏛️ HistoryHub</h4><p><a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a> — <a href="tel:+33140201500">+33 1 40 20 15 00</a></p></div>
-        <div class="fc"><h4>Pages</h4><ul><li><a href="index.html">Hall d'Entrée</a></li><li><a href="chronologie.html">Chronologie</a></li></ul></div>
-        <div class="fc"><h4>Sources</h4><ul><li><a href="https://www.openstreetmap.org" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></li><li><a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica BnF</a></li><li><a href="https://www.ina.fr" target="_blank" rel="noopener noreferrer">INA France</a></li></ul></div>
+            <hr>
+
+            <!-- Tableau des conflits -->
+            <section id="conflits">
+                <h2>📊 Tableau des Conflits</h2>
+                <div class="tableau">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Conflit</th>
+                                <th>Période</th>
+                                <th colspan="2">Pertes humaines</th>
+                                <th>Issue</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1ère Guerre Mondiale</strong></td>
+                                <td>1914–1918</td>
+                                <td>~10M militaires</td>
+                                <td>~8M civils</td>
+                                <td>Traité de Versailles</td>
+                            </tr>
+                            <tr>
+                                <td><strong>2e Guerre Mondiale</strong></td>
+                                <td>1939–1945</td>
+                                <td>~25M militaires</td>
+                                <td>~55M civils</td>
+                                <td>Capitulation des Axes</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2"><strong>Guerre Froide</strong></td>
+                                <td>1950–1953</td>
+                                <td colspan="2">~4,5M (Corée)</td>
+                                <td>Armistice</td>
+                            </tr>
+                            <tr>
+                                <td>1955–1975</td>
+                                <td colspan="2">~3,5M (Vietnam)</td>
+                                <td>Réunification</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="5">
+                                    <em>Sources : Encyclopædia Britannica, SIPRI — Estimations historiques.</em>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- Vidéo -->
+            <section id="video">
+                <h2>🎬 Documentaire</h2>
+                <h3>« Les Grandes Guerres : Comprendre pour ne pas oublier »</h3>
+                <p>Production HistoryHub — <small>Durée : 28 min</small></p>
+                <video controls poster="images/poster.jpg">
+                    <source src="medias/documentaire.mp4" type="video/mp4">
+                    <source src="medias/documentaire.webm" type="video/webm">
+                    <p>Vidéo non supportée. <a href="medias/documentaire.mp4">Télécharger</a>.</p>
+                </video>
+            </section>
+
+            <hr>
+
+            <!-- Carte iframe -->
+            <section id="carte">
+                <h2>🗺️ Plages du Débarquement</h2>
+                <p>
+                    Cinq plages normandes : <b>Utah, Omaha, Gold, Juno, Sword</b>
+                    sur <mark>80 km</mark> de côtes.
+                </p>
+                <div class="carte-map">
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-1.8066,49.2800,-0.1099,49.4500&layer=mapnik"
+                        title="Carte — Plages du Débarquement, Normandie"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p><small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributeurs.</small></p>
+            </section>
+
+            <hr>
+
+            <!-- Formulaire de don -->
+            <section id="don">
+                <h2>💝 Formulaire de Don</h2>
+                <p>
+                    <strong>HistoryHub</strong> est <em>à but non lucratif</em>.
+                    Votre soutien préserve la <mark>mémoire collective</mark>.
+                </p>
+                <div class="boite-form">
+                    <h3>Vos Informations</h3>
+                    <h6>Les champs <span style="color:var(--clair)">*</span> sont obligatoires</h6>
+                    <form action="#" method="post" novalidate>
+                        <div class="form-grille">
+
+                            <div class="champ">
+                                <label for="prenom">Prénom <span class="req">*</span></label>
+                                <input type="text" id="prenom" name="prenom"
+                                    placeholder="Votre prénom"
+                                    required pattern="[A-Za-zÀ-ÿ\s\-]{2,50}"
+                                    autocomplete="given-name">
+                            </div>
+
+                            <div class="champ">
+                                <label for="nom">Nom <span class="req">*</span></label>
+                                <input type="text" id="nom" name="nom"
+                                    placeholder="Votre nom"
+                                    required pattern="[A-Za-zÀ-ÿ\s\-]{2,50}"
+                                    autocomplete="family-name">
+                            </div>
+
+                            <div class="champ">
+                                <label for="email">Email <span class="req">*</span></label>
+                                <input type="email" id="email" name="email"
+                                    placeholder="exemple@domaine.fr"
+                                    required autocomplete="email">
+                            </div>
+
+                            <div class="champ">
+                                <label for="mdp">Mot de passe <span class="req">*</span></label>
+                                <input type="password" id="mdp" name="mdp"
+                                    placeholder="Min. 8 caractères"
+                                    required pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                                    autocomplete="new-password">
+                            </div>
+
+                            <div class="champ">
+                                <label for="montant">Montant (€) <span class="req">*</span></label>
+                                <input type="number" id="montant" name="montant"
+                                    placeholder="10" required min="1" max="10000">
+                            </div>
+
+                            <div class="champ">
+                                <label for="naissance">Date de naissance</label>
+                                <input type="date" id="naissance" name="naissance"
+                                    min="1900-01-01" max="2010-12-31">
+                            </div>
+
+                            <div class="champ">
+                                <label for="frequence">Fréquence <span class="req">*</span></label>
+                                <select id="frequence" name="frequence" required>
+                                    <option value="" disabled selected>Choisir…</option>
+                                    <option value="unique">Don unique</option>
+                                    <option value="mensuel">Mensuel</option>
+                                    <option value="annuel">Annuel</option>
+                                </select>
+                            </div>
+
+                            <div class="champ">
+                                <label for="pays">Pays</label>
+                                <select id="pays" name="pays">
+                                    <option value="FR">France</option>
+                                    <option value="BE">Belgique</option>
+                                    <option value="MA">Maroc</option>
+                                    <option value="DZ">Algérie</option>
+                                    <option value="TN">Tunisie</option>
+                                </select>
+                            </div>
+
+                            <div class="champ plein">
+                                <label for="message">Message <small>(facultatif)</small></label>
+                                <textarea id="message" name="message"
+                                    placeholder="Pourquoi soutenez-vous HistoryHub ?">
+                                </textarea>
+                            </div>
+
+                        </div>
+                        <div class="boutons">
+                            <input type="submit" value="✅ Valider mon Don">
+                            <input type="reset"  value="🔄 Réinitialiser">
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- Bibliographie (ol) -->
+            <section id="biblio">
+                <h2>📚 Bibliographie</h2>
+                <h4>Ouvrages recommandés par notre comité scientifique :</h4>
+                <ol>
+                    <li>
+                        <strong>Keegan, John</strong> —
+                        <em>La Première Guerre Mondiale</em>. Perrin, 2003.
+                    </li>
+                    <li>
+                        <strong>Beevor, Antony</strong> —
+                        <em>La Seconde Guerre Mondiale</em>. Calmann-Lévy, 2012.
+                    </li>
+                    <li>
+                        <strong>Hobsbawm, Eric</strong> —
+                        <em>L'Âge des Extrêmes</em>. Complexe, 1999.
+                    </li>
+                    <li>
+                        <strong>Westad, Odd Arne</strong> —
+                        <em>La Guerre Froide : Une Histoire Mondiale</em>. Payot, 2020.
+                    </li>
+                </ol>
+            </section>
+
+        </div>
+
+        <!-- Aside -->
+        <aside>
+            <h3>🧭 Sur cette page</h3>
+            <ul>
+                <li><a href="#chronologie">Frise chronologique</a></li>
+                <li><a href="#archives">Archives photos</a></li>
+                <li><a href="#conflits">Tableau conflits</a></li>
+                <li><a href="#video">Documentaire</a></li>
+                <li><a href="#carte">Carte Normandie</a></li>
+                <li><a href="#don">Formulaire de don</a></li>
+                <li><a href="#biblio">Bibliographie</a></li>
+            </ul>
+            <hr>
+            <h4>📞 Contact</h4>
+            <p>Tél : <a href="tel:+33140201500">+33 1 40 20 15 00</a></p>
+            <p>Email : <a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a></p>
+        </aside>
+
     </div>
-    <div class="fb"><p>&copy; 2026 <strong>HistoryHub</strong> — Contenu éducatif. <small>Archives issues de fonds publics et domaine public.</small></p></div>
-</div></footer>
+</main>
+
+<!-- PIED DE PAGE -->
+<footer>
+    <div class="wrap">
+        <div class="pied-cols">
+            <div class="pied-col">
+                <h4>🏛️ HistoryHub</h4>
+                <p><a href="mailto:contact@historyhub.fr">contact@historyhub.fr</a></p>
+            </div>
+            <div class="pied-col">
+                <h4>Pages</h4>
+                <ul>
+                    <li><a href="index.html">Hall d'Entrée</a></li>
+                    <li><a href="chronologie.html">Chronologie</a></li>
+                </ul>
+            </div>
+            <div class="pied-col">
+                <h4>Sources</h4>
+                <ul>
+                    <li><a href="https://www.openstreetmap.org" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></li>
+                    <li><a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica BnF</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="pied-bas">
+            <p>&copy; 2026 <strong>HistoryHub</strong> — Contenu éducatif.</p>
+        </div>
+    </div>
+</footer>
+
 </body>
 </html>
